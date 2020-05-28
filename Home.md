@@ -7,6 +7,9 @@ Como vemos a continuación , nos pregunta sobre el sangrado, emociones, dolor, t
 
 Como podemos ver en esa imagen también vemos como dentro de cada pregunta existen varias opciones para elegir la cual se adapte mejor a nosotras
 
-El programa se va basa en preguntas secuenciales las cuales tienes varias opciones y nosotros las seleccionamos a trabes de números y finalmente cada vez que acabes una secuencias se guardan en nuestro fichero para tener un seguimiento , también podemos consultar ese fichero sin necesidad de realizar ninguna sentencia de preguntas 
+El programa se va basa en preguntas secuenciales las cuales tienes varias opciones y nosotros las seleccionamos a trabes de números y finalmente cada vez que acabes una secuencias se guardan en nuestro fichero para tener un seguimiento , también podemos consultar ese fichero sin necesidad de realizar ninguna sentencia de preguntas
+Cada persona debe adaptar su app a su fichero en este punto : 
+[https://github.com/aigora/twE105_1920-regulandolavida/blob/master/images/ficheros.jpg](https://github.com/aigora/twE105_1920-regulandolavida/blob/master/images/ficheros.jpg)
+ 
 
 Espero que sea de utilidad , y podamos seguir regulandolavida mucho mas tiempo!
